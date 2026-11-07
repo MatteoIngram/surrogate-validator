@@ -1,6 +1,6 @@
 {
- "generated": "2026-10-31",
- "end": "2026-10-30",
+ "generated": "2026-11-07",
+ "end": "2026-11-06",
  "n_obs": 1500,
  "n_surrogates": 199,
  "validate_version": "1.1.0",
@@ -11,8 +11,8 @@
    "name": "S&P 500",
    "ticker": "^GSPC",
    "note": "",
-   "start": "2020-11-10",
-   "end": "2026-10-30",
+   "start": "2020-11-17",
+   "end": "2026-11-06",
    "n_obs": 1500,
    "zero_return_share": 0.0,
    "params": {
@@ -20,12 +20,12 @@
     "m": 4
    },
    "garch": {
-    "mu": 0.000478433666348822,
-    "omega": 3.0318656994588707e-06,
-    "alpha": 0.11110703493906518,
-    "beta": 0.8623623917998523,
-    "nu": 6.884381784762078,
-    "persistence": 0.9734694267389175
+    "mu": 0.0005106955933225071,
+    "omega": 3.1373399056917894e-06,
+    "alpha": 0.11537767967867389,
+    "beta": 0.8596084059289523,
+    "nu": 6.459886275006252,
+    "persistence": 0.9749860856076261
    },
    "overall": "Nonlinear dependence is present in the raw series but disappears after GARCH(1,1) filtering: the structure is volatility clustering, not predictable dynamics in the mean.",
    "overall_reject": true,
@@ -33,61 +33,61 @@
     {
      "id": "bds_raw",
      "name": "BDS, raw returns",
-     "statistic": 9.06772254109083,
+     "statistic": 8.881915225183393,
      "p_value": 0.005,
      "p_holm": 0.02,
      "reject": true,
      "direction": "above",
-     "surrogate_median": -0.07685469078761345,
-     "surrogate_q025": -1.7358233068040116,
-     "surrogate_q975": 2.0815601561828947
+     "surrogate_median": 0.023464797838640104,
+     "surrogate_q025": -1.797344200955196,
+     "surrogate_q975": 1.5880117012521455
     },
     {
      "id": "bds_resid",
      "name": "BDS, GARCH residuals",
-     "statistic": -0.3972729878228841,
-     "p_value": 0.85,
-     "p_holm": 1.0,
+     "statistic": -0.6430045738330156,
+     "p_value": 0.38,
+     "p_holm": 0.76,
      "reject": false,
      "direction": "below",
-     "surrogate_median": -0.16014907175477924,
-     "surrogate_q025": -1.7299359176772156,
-     "surrogate_q975": 1.780616519092809
+     "surrogate_median": 0.0526427305477109,
+     "surrogate_q025": -1.7837971752215944,
+     "surrogate_q975": 2.198704105496309
     },
     {
      "id": "lyap_raw",
      "name": "Lyapunov, raw returns",
-     "statistic": 0.12645543593776437,
-     "p_value": 0.19,
-     "p_holm": 0.5700000000000001,
+     "statistic": 0.12657468350138748,
+     "p_value": 0.18,
+     "p_holm": 0.54,
      "reject": false,
      "direction": "below",
-     "surrogate_median": 0.1287136826836615,
-     "surrogate_q025": 0.12557114906476924,
-     "surrogate_q975": 0.13173379429670812
+     "surrogate_median": 0.12875559141608758,
+     "surrogate_q025": 0.1255515331135034,
+     "surrogate_q975": 0.1318875679517766
     },
     {
      "id": "lyap_resid",
      "name": "Lyapunov, GARCH residuals",
-     "statistic": 0.12777808154571985,
-     "p_value": 0.645,
-     "p_holm": 1.0,
+     "statistic": 0.12786397483061707,
+     "p_value": 0.565,
+     "p_holm": 0.76,
      "reject": false,
      "direction": "below",
-     "surrogate_median": 0.12868162671318287,
-     "surrogate_q025": 0.1256412425411911,
-     "surrogate_q975": 0.1313511135072509
+     "surrogate_median": 0.1287116427387738,
+     "surrogate_q025": 0.12552459649440997,
+     "surrogate_q975": 0.1319229313552076
     }
    ],
-   "seconds": 37.5
+   "seconds": 70.7
   },
   {
    "asset_class": "Equity indices",
    "name": "FTSE 100",
    "ticker": "^FTSE",
    "note": "",
-   "start": "2020-11-19",
-   "end": "2026-10-30",
+   "start": "2020-11-26",
+   "end": "2026-11-06",
    "n_obs": 1500,
    "zero_return_share": 0.0006666666666666666,
    "params": {
@@ -95,12 +95,12 @@
     "m": 4
    },
    "garch": {
-    "mu": 0.00026090723689475636,
-    "omega": 1.0878428809537444e-05,
-    "alpha": 0.18175582331680903,
-    "beta": 0.6526561892608249,
-    "nu": 4.584645057989026,
-    "persistence": 0.834412012577634
+    "mu": 0.00026521907594951184,
+    "omega": 1.1345580497505573e-05,
+    "alpha": 0.187163274961087,
+    "beta": 0.6417370249478843,
+    "nu": 4.576588577467651,
+    "persistence": 0.8289002999089713
    },
    "overall": "Nonlinear dependence is present in the raw series but disappears after GARCH(1,1) filtering: the structure is volatility clustering, not predictable dynamics in the mean.",
    "overall_reject": true,
@@ -108,61 +108,61 @@
     {
      "id": "bds_raw",
      "name": "BDS, raw returns",
-     "statistic": 9.509908940446238,
+     "statistic": 9.711089012691762,
      "p_value": 0.005,
      "p_holm": 0.02,
      "reject": true,
      "direction": "above",
-     "surrogate_median": -0.17197697661568467,
-     "surrogate_q025": -1.8392886131767505,
-     "surrogate_q975": 1.7531841891704334
+     "surrogate_median": -0.2117146815898957,
+     "surrogate_q025": -1.9644564049979714,
+     "surrogate_q975": 1.5864085631236648
     },
     {
      "id": "bds_resid",
      "name": "BDS, GARCH residuals",
-     "statistic": 0.24272422832123022,
-     "p_value": 0.74,
+     "statistic": 0.39273830959710365,
+     "p_value": 0.735,
      "p_holm": 1.0,
      "reject": false,
      "direction": "above",
-     "surrogate_median": -0.06669843564063549,
-     "surrogate_q025": -1.7078388750055538,
-     "surrogate_q975": 1.9145349328933021
+     "surrogate_median": -0.022535939980069426,
+     "surrogate_q025": -1.6581722386621212,
+     "surrogate_q975": 1.9740775703000775
     },
     {
      "id": "lyap_raw",
      "name": "Lyapunov, raw returns",
-     "statistic": 0.12859604365177582,
-     "p_value": 0.675,
+     "statistic": 0.12889893377394107,
+     "p_value": 1.0,
      "p_holm": 1.0,
      "reject": false,
-     "direction": "below",
-     "surrogate_median": 0.1292333796824961,
-     "surrogate_q025": 0.12603094940768242,
-     "surrogate_q975": 0.1323728066911931
+     "direction": "above",
+     "surrogate_median": 0.1288958618057078,
+     "surrogate_q025": 0.12588522281577585,
+     "surrogate_q975": 0.13161369578338555
     },
     {
      "id": "lyap_resid",
      "name": "Lyapunov, GARCH residuals",
-     "statistic": 0.12931160348304127,
-     "p_value": 0.7,
+     "statistic": 0.12955452448791172,
+     "p_value": 0.585,
      "p_holm": 1.0,
      "reject": false,
      "direction": "above",
-     "surrogate_median": 0.1286828206746614,
-     "surrogate_q025": 0.12550716887537916,
-     "surrogate_q975": 0.13195424922851207
+     "surrogate_median": 0.1287097958397772,
+     "surrogate_q025": 0.1256445231936867,
+     "surrogate_q975": 0.1315962766579873
     }
    ],
-   "seconds": 38.3
+   "seconds": 72.2
   },
   {
    "asset_class": "Equity indices",
    "name": "Euro Stoxx 50",
    "ticker": "^STOXX50E",
    "note": "",
-   "start": "2020-11-13",
-   "end": "2026-10-30",
+   "start": "2020-11-20",
+   "end": "2026-11-06",
    "n_obs": 1500,
    "zero_return_share": 0.0,
    "params": {
@@ -170,12 +170,12 @@
     "m": 4
    },
    "garch": {
-    "mu": 0.0004715577161040531,
-    "omega": 1.0418081795070011e-05,
-    "alpha": 0.15733508631849544,
-    "beta": 0.7574321698456329,
-    "nu": 5.514251125316302,
-    "persistence": 0.9147672561641284
+    "mu": 0.00046724827479249293,
+    "omega": 1.0498458016486996e-05,
+    "alpha": 0.15766392662286144,
+    "beta": 0.7567237985780065,
+    "nu": 5.5405813661370935,
+    "persistence": 0.914387725200868
    },
    "overall": "Nonlinear dependence is present in the raw series but disappears after GARCH(1,1) filtering: the structure is volatility clustering, not predictable dynamics in the mean.",
    "overall_reject": true,
@@ -183,61 +183,61 @@
     {
      "id": "bds_raw",
      "name": "BDS, raw returns",
-     "statistic": 9.28000176653486,
+     "statistic": 9.19083816520052,
      "p_value": 0.005,
      "p_holm": 0.02,
      "reject": true,
      "direction": "above",
-     "surrogate_median": -0.1766862022020691,
-     "surrogate_q025": -1.7244572303131922,
-     "surrogate_q975": 1.80826946476492
+     "surrogate_median": 0.18688387227097944,
+     "surrogate_q025": -1.7861238083321866,
+     "surrogate_q975": 1.9628129712923705
     },
     {
      "id": "bds_resid",
      "name": "BDS, GARCH residuals",
-     "statistic": 0.4556263675019207,
-     "p_value": 0.64,
+     "statistic": 0.3707653426709823,
+     "p_value": 0.66,
      "p_holm": 1.0,
      "reject": false,
      "direction": "above",
-     "surrogate_median": -0.04976563868475657,
-     "surrogate_q025": -1.657938412868793,
-     "surrogate_q975": 2.0323237724183874
+     "surrogate_median": -0.06732109548846538,
+     "surrogate_q025": -1.7175312474151563,
+     "surrogate_q975": 2.2712649343208655
     },
     {
      "id": "lyap_raw",
      "name": "Lyapunov, raw returns",
-     "statistic": 0.12699774298460584,
-     "p_value": 0.22,
-     "p_holm": 0.66,
+     "statistic": 0.12701388821587684,
+     "p_value": 0.245,
+     "p_holm": 0.735,
      "reject": false,
      "direction": "below",
-     "surrogate_median": 0.12885449172567762,
-     "surrogate_q025": 0.12543911976171612,
-     "surrogate_q975": 0.13210033527053774
+     "surrogate_median": 0.1289120355402829,
+     "surrogate_q025": 0.12582887070218526,
+     "surrogate_q975": 0.13200541836294588
     },
     {
      "id": "lyap_resid",
      "name": "Lyapunov, GARCH residuals",
-     "statistic": 0.1291384996344888,
-     "p_value": 0.56,
+     "statistic": 0.12888879504767434,
+     "p_value": 0.665,
      "p_holm": 1.0,
      "reject": false,
      "direction": "above",
-     "surrogate_median": 0.12832356160486127,
-     "surrogate_q025": 0.12545285716471546,
-     "surrogate_q975": 0.1313994166587032
+     "surrogate_median": 0.12829548696828763,
+     "surrogate_q025": 0.1255025536879893,
+     "surrogate_q975": 0.13114446970907426
     }
    ],
-   "seconds": 37.8
+   "seconds": 71.5
   },
   {
    "asset_class": "Equity indices",
    "name": "Nikkei 225",
    "ticker": "^N225",
    "note": "",
-   "start": "2020-09-09",
-   "end": "2026-10-30",
+   "start": "2020-09-15",
+   "end": "2026-11-06",
    "n_obs": 1500,
    "zero_return_share": 0.0,
    "params": {
@@ -245,12 +245,12 @@
     "m": 4
    },
    "garch": {
-    "mu": 0.00022983323620848577,
-    "omega": 2.120394304490804e-05,
-    "alpha": 0.14694534254481942,
-    "beta": 0.743386847643223,
-    "nu": 6.406596249742367,
-    "persistence": 0.8903321901880424
+    "mu": 0.0002796681384010417,
+    "omega": 2.1080641157214036e-05,
+    "alpha": 0.14900543570290492,
+    "beta": 0.7458953830996686,
+    "nu": 6.187806356067674,
+    "persistence": 0.8949008188025735
    },
    "overall": "Nonlinear dependence is present in the raw series but disappears after GARCH(1,1) filtering: the structure is volatility clustering, not predictable dynamics in the mean.",
    "overall_reject": true,
@@ -258,61 +258,61 @@
     {
      "id": "bds_raw",
      "name": "BDS, raw returns",
-     "statistic": 8.024595759669628,
+     "statistic": 8.27151633625072,
      "p_value": 0.005,
      "p_holm": 0.02,
      "reject": true,
      "direction": "above",
-     "surrogate_median": 0.12289513154109272,
-     "surrogate_q025": -1.78495575071949,
-     "surrogate_q975": 1.9053414345084365
+     "surrogate_median": 0.12056466154763461,
+     "surrogate_q025": -1.6934507034268687,
+     "surrogate_q975": 2.438625866718008
     },
     {
      "id": "bds_resid",
      "name": "BDS, GARCH residuals",
-     "statistic": 0.19100212630517216,
-     "p_value": 0.745,
-     "p_holm": 0.94,
+     "statistic": 0.42593533682547713,
+     "p_value": 0.68,
+     "p_holm": 1.0,
      "reject": false,
      "direction": "above",
-     "surrogate_median": -0.13514420738622615,
-     "surrogate_q025": -1.9361917595686189,
-     "surrogate_q975": 1.894474582365
+     "surrogate_median": -0.05032603359085555,
+     "surrogate_q025": -1.844250604623947,
+     "surrogate_q975": 1.869479648096707
     },
     {
      "id": "lyap_raw",
      "name": "Lyapunov, raw returns",
-     "statistic": 0.12938804999956013,
-     "p_value": 0.47,
-     "p_holm": 0.94,
+     "statistic": 0.12889374547153887,
+     "p_value": 0.875,
+     "p_holm": 1.0,
      "reject": false,
      "direction": "above",
-     "surrogate_median": 0.12824188216269855,
-     "surrogate_q025": 0.12535554792942574,
-     "surrogate_q975": 0.13147454710585596
+     "surrogate_median": 0.12858395465612324,
+     "surrogate_q025": 0.1253227789921195,
+     "surrogate_q975": 0.13137405313815226
     },
     {
      "id": "lyap_resid",
      "name": "Lyapunov, GARCH residuals",
-     "statistic": 0.12980710688542915,
-     "p_value": 0.23,
-     "p_holm": 0.6900000000000001,
+     "statistic": 0.12974241619646792,
+     "p_value": 0.285,
+     "p_holm": 0.855,
      "reject": false,
      "direction": "above",
-     "surrogate_median": 0.12810050817621216,
-     "surrogate_q025": 0.12498947942306671,
-     "surrogate_q975": 0.13059210163951565
+     "surrogate_median": 0.12823483518610926,
+     "surrogate_q025": 0.12491804673784238,
+     "surrogate_q975": 0.1308610446533059
     }
    ],
-   "seconds": 38.2
+   "seconds": 71.7
   },
   {
    "asset_class": "Equity indices",
    "name": "MSCI Emerging Markets",
    "ticker": "EEM",
    "note": "iShares ETF used as proxy for the index",
-   "start": "2020-11-10",
-   "end": "2026-10-30",
+   "start": "2020-11-17",
+   "end": "2026-11-06",
    "n_obs": 1500,
    "zero_return_share": 0.004666666666666667,
    "params": {
@@ -320,12 +320,12 @@
     "m": 5
    },
    "garch": {
-    "mu": 0.00023443807828617483,
-    "omega": 4.744149874185317e-06,
-    "alpha": 0.07122228364197897,
-    "beta": 0.8988496569389761,
-    "nu": 6.994277474690769,
-    "persistence": 0.970071940580955
+    "mu": 0.00026245461532363695,
+    "omega": 4.718080842618474e-06,
+    "alpha": 0.07200622108439979,
+    "beta": 0.8997358171051275,
+    "nu": 6.5404665591612945,
+    "persistence": 0.9717420381895273
    },
    "overall": "Nonlinear dependence is present in the raw series but disappears after GARCH(1,1) filtering: the structure is volatility clustering, not predictable dynamics in the mean.",
    "overall_reject": true,
@@ -333,61 +333,61 @@
     {
      "id": "bds_raw",
      "name": "BDS, raw returns",
-     "statistic": 5.450140282356646,
+     "statistic": 5.479057893865162,
      "p_value": 0.005,
      "p_holm": 0.02,
      "reject": true,
      "direction": "above",
-     "surrogate_median": 0.1715120154436795,
-     "surrogate_q025": -1.4612668900067243,
-     "surrogate_q975": 2.2044343814461103
+     "surrogate_median": 0.2922460464608271,
+     "surrogate_q025": -1.5417535679788337,
+     "surrogate_q975": 2.4772807350274135
     },
     {
      "id": "bds_resid",
      "name": "BDS, GARCH residuals",
-     "statistic": -0.6550492153236167,
-     "p_value": 0.58,
-     "p_holm": 0.8,
+     "statistic": -0.7551942367136986,
+     "p_value": 0.485,
+     "p_holm": 0.67,
      "reject": false,
      "direction": "below",
-     "surrogate_median": -0.13355707468122135,
-     "surrogate_q025": -1.8183634665339452,
-     "surrogate_q975": 1.5036014800892705
+     "surrogate_median": -0.012688018443217278,
+     "surrogate_q025": -1.9709225062000433,
+     "surrogate_q975": 1.9550532741427884
     },
     {
      "id": "lyap_raw",
      "name": "Lyapunov, raw returns",
-     "statistic": 0.0731204660707891,
-     "p_value": 0.4,
-     "p_holm": 0.8,
+     "statistic": 0.07310522907488642,
+     "p_value": 0.335,
+     "p_holm": 0.67,
      "reject": false,
      "direction": "below",
-     "surrogate_median": 0.07416435212662745,
-     "surrogate_q025": 0.07206764276475863,
-     "surrogate_q975": 0.07660845109587432
+     "surrogate_median": 0.07425183828208275,
+     "surrogate_q025": 0.071995618578611,
+     "surrogate_q975": 0.07677952144522815
     },
     {
      "id": "lyap_resid",
      "name": "Lyapunov, GARCH residuals",
-     "statistic": 0.0757023917155545,
-     "p_value": 0.11,
-     "p_holm": 0.33,
+     "statistic": 0.07569619372875852,
+     "p_value": 0.185,
+     "p_holm": 0.5549999999999999,
      "reject": false,
      "direction": "above",
-     "surrogate_median": 0.07403899709294949,
-     "surrogate_q025": 0.07203098788069269,
-     "surrogate_q975": 0.07589880526191124
+     "surrogate_median": 0.07409413848527052,
+     "surrogate_q025": 0.0720426245716481,
+     "surrogate_q975": 0.0766785685976617
     }
    ],
-   "seconds": 38.2
+   "seconds": 71.3
   },
   {
    "asset_class": "FX",
    "name": "EUR/USD",
    "ticker": "EURUSD=X",
    "note": "",
-   "start": "2021-01-25",
-   "end": "2026-10-30",
+   "start": "2021-02-01",
+   "end": "2026-11-06",
    "n_obs": 1500,
    "zero_return_share": 0.0026666666666666666,
    "params": {
@@ -395,12 +395,12 @@
     "m": 4
    },
    "garch": {
-    "mu": -6.74341857862319e-05,
-    "omega": 1.2105806931421675e-07,
-    "alpha": 0.040290488632701855,
-    "beta": 0.9548325296659353,
-    "nu": 6.490436360595867,
-    "persistence": 0.9951230182986373
+    "mu": -6.378650899307616e-05,
+    "omega": 1.1541635329905708e-07,
+    "alpha": 0.04015131399913188,
+    "beta": 0.9551171571787713,
+    "nu": 6.539355935552203,
+    "persistence": 0.9952684711779032
    },
    "overall": "Nonlinear dependence is present in the raw series but disappears after GARCH(1,1) filtering: the structure is volatility clustering, not predictable dynamics in the mean.",
    "overall_reject": true,
@@ -408,61 +408,61 @@
     {
      "id": "bds_raw",
      "name": "BDS, raw returns",
-     "statistic": 6.896144687769777,
+     "statistic": 6.869519785971649,
      "p_value": 0.005,
      "p_holm": 0.02,
      "reject": true,
      "direction": "above",
-     "surrogate_median": 0.001344402321545925,
-     "surrogate_q025": -1.8610456258537607,
-     "surrogate_q975": 1.9383938273821446
+     "surrogate_median": -0.05913454417541563,
+     "surrogate_q025": -1.7847408254335138,
+     "surrogate_q975": 1.671600701407567
     },
     {
      "id": "bds_resid",
      "name": "BDS, GARCH residuals",
-     "statistic": 0.23594896632328755,
-     "p_value": 0.795,
+     "statistic": 0.106645911834189,
+     "p_value": 0.825,
      "p_holm": 1.0,
      "reject": false,
      "direction": "above",
-     "surrogate_median": -0.002607909802762723,
-     "surrogate_q025": -1.8206073330100492,
-     "surrogate_q975": 1.7776209285829117
+     "surrogate_median": -0.12757069870723448,
+     "surrogate_q025": -1.7011290525685678,
+     "surrogate_q975": 1.730620335942296
     },
     {
      "id": "lyap_raw",
      "name": "Lyapunov, raw returns",
-     "statistic": 0.09550312403770553,
-     "p_value": 0.94,
+     "statistic": 0.09546985662002953,
+     "p_value": 0.93,
      "p_holm": 1.0,
      "reject": false,
      "direction": "above",
-     "surrogate_median": 0.0954514209318917,
-     "surrogate_q025": 0.0929267755494026,
-     "surrogate_q975": 0.09741689694428132
+     "surrogate_median": 0.09539528645797067,
+     "surrogate_q025": 0.09291310312324237,
+     "surrogate_q975": 0.09739286115987494
     },
     {
      "id": "lyap_resid",
      "name": "Lyapunov, GARCH residuals",
-     "statistic": 0.09680742070964614,
-     "p_value": 0.105,
-     "p_holm": 0.315,
+     "statistic": 0.09674175421122479,
+     "p_value": 0.145,
+     "p_holm": 0.43499999999999994,
      "reject": false,
      "direction": "above",
-     "surrogate_median": 0.09512246107881041,
-     "surrogate_q025": 0.09306207558573298,
-     "surrogate_q975": 0.09691993072065451
+     "surrogate_median": 0.09522251459538002,
+     "surrogate_q025": 0.09320429416176335,
+     "surrogate_q975": 0.09728231483958646
     }
    ],
-   "seconds": 37.5
+   "seconds": 70.5
   },
   {
    "asset_class": "FX",
    "name": "GBP/USD",
    "ticker": "GBPUSD=X",
    "note": "",
-   "start": "2021-01-25",
-   "end": "2026-10-30",
+   "start": "2021-02-01",
+   "end": "2026-11-06",
    "n_obs": 1500,
    "zero_return_share": 0.0006666666666666666,
    "params": {
@@ -470,12 +470,12 @@
     "m": 4
    },
    "garch": {
-    "mu": 3.255854150066531e-05,
-    "omega": 2.9666962953804295e-07,
-    "alpha": 0.03966745652176905,
-    "beta": 0.9479134962303174,
-    "nu": 8.207169688659537,
-    "persistence": 0.9875809527520865
+    "mu": 3.728493591702693e-05,
+    "omega": 2.776855871249486e-07,
+    "alpha": 0.03968797248515508,
+    "beta": 0.9487107814919311,
+    "nu": 8.115040046551155,
+    "persistence": 0.9883987539770862
    },
    "overall": "Nonlinear dependence is present in the raw series but disappears after GARCH(1,1) filtering: the structure is volatility clustering, not predictable dynamics in the mean.",
    "overall_reject": true,
@@ -483,61 +483,61 @@
     {
      "id": "bds_raw",
      "name": "BDS, raw returns",
-     "statistic": 8.09697287902743,
+     "statistic": 8.143412077852428,
      "p_value": 0.005,
      "p_holm": 0.02,
      "reject": true,
      "direction": "above",
-     "surrogate_median": -0.18711695999524067,
-     "surrogate_q025": -1.5482332576083728,
-     "surrogate_q975": 2.0274687684447916
+     "surrogate_median": 0.008956912327312869,
+     "surrogate_q025": -1.5706774045320737,
+     "surrogate_q975": 1.969170168604991
     },
     {
      "id": "bds_resid",
      "name": "BDS, GARCH residuals",
-     "statistic": 0.7711256592478374,
-     "p_value": 0.425,
+     "statistic": 0.742203696274857,
+     "p_value": 0.345,
      "p_holm": 1.0,
      "reject": false,
      "direction": "above",
-     "surrogate_median": -0.004741149216419022,
-     "surrogate_q025": -1.7099834493917772,
-     "surrogate_q975": 2.2842545011835287
+     "surrogate_median": -0.1591149034915017,
+     "surrogate_q025": -1.6735547181723536,
+     "surrogate_q975": 1.8661437618458023
     },
     {
      "id": "lyap_raw",
      "name": "Lyapunov, raw returns",
-     "statistic": 0.09778915696023306,
-     "p_value": 0.34,
+     "statistic": 0.09797919417705565,
+     "p_value": 0.515,
      "p_holm": 1.0,
      "reject": false,
      "direction": "below",
-     "surrogate_median": 0.09904285071651119,
-     "surrogate_q025": 0.09671770521487019,
-     "surrogate_q975": 0.10161466057147732
+     "surrogate_median": 0.09884880304479343,
+     "surrogate_q025": 0.09656201646282787,
+     "surrogate_q975": 0.1019836938140972
     },
     {
      "id": "lyap_resid",
      "name": "Lyapunov, GARCH residuals",
-     "statistic": 0.0993146685526156,
-     "p_value": 0.75,
+     "statistic": 0.0994625454281893,
+     "p_value": 0.73,
      "p_holm": 1.0,
      "reject": false,
      "direction": "above",
-     "surrogate_median": 0.09896201703984268,
-     "surrogate_q025": 0.09631872301000793,
-     "surrogate_q975": 0.10186610657927514
+     "surrogate_median": 0.09903423813600071,
+     "surrogate_q025": 0.0967106213561808,
+     "surrogate_q975": 0.1018238405897766
     }
    ],
-   "seconds": 38.0
+   "seconds": 70.4
   },
   {
    "asset_class": "FX",
    "name": "USD/JPY",
    "ticker": "JPY=X",
    "note": "",
-   "start": "2021-01-25",
-   "end": "2026-10-30",
+   "start": "2021-02-01",
+   "end": "2026-11-06",
    "n_obs": 1500,
    "zero_return_share": 0.002,
    "params": {
@@ -545,12 +545,12 @@
     "m": 4
    },
    "garch": {
-    "mu": 0.0002133471661197511,
-    "omega": 4.758350816674046e-07,
-    "alpha": 0.08243392738060196,
-    "beta": 0.9120408944906733,
-    "nu": 4.5002533769987485,
-    "persistence": 0.9944748218712752
+    "mu": 0.00020944757593932228,
+    "omega": 4.6857903472603246e-07,
+    "alpha": 0.08185943468143232,
+    "beta": 0.912498849149462,
+    "nu": 4.5177787571860515,
+    "persistence": 0.9943582838308943
    },
    "overall": "Nonlinear dependence is present in the raw series but disappears after GARCH(1,1) filtering: the structure is volatility clustering, not predictable dynamics in the mean.",
    "overall_reject": true,
@@ -558,61 +558,61 @@
     {
      "id": "bds_raw",
      "name": "BDS, raw returns",
-     "statistic": 8.072772166055664,
+     "statistic": 8.148593268096253,
      "p_value": 0.005,
      "p_holm": 0.02,
      "reject": true,
      "direction": "above",
-     "surrogate_median": -0.1062552647035169,
-     "surrogate_q025": -1.7002123993175586,
-     "surrogate_q975": 1.7942700901753508
+     "surrogate_median": -0.17974559871053622,
+     "surrogate_q025": -1.8663909416614786,
+     "surrogate_q975": 1.7613965109590113
     },
     {
      "id": "bds_resid",
      "name": "BDS, GARCH residuals",
-     "statistic": 1.3720257345425397,
-     "p_value": 0.135,
-     "p_holm": 0.405,
+     "statistic": 1.6320148439298394,
+     "p_value": 0.07,
+     "p_holm": 0.21000000000000002,
      "reject": false,
      "direction": "above",
-     "surrogate_median": -0.020563396438850648,
-     "surrogate_q025": -1.8889119054133858,
-     "surrogate_q975": 1.7232869889444828
+     "surrogate_median": -0.03446054038142747,
+     "surrogate_q025": -1.859347225525542,
+     "surrogate_q975": 1.6801609279021008
     },
     {
      "id": "lyap_raw",
      "name": "Lyapunov, raw returns",
-     "statistic": 0.09945688288053098,
-     "p_value": 0.965,
+     "statistic": 0.09955032501303031,
+     "p_value": 0.925,
      "p_holm": 1.0,
      "reject": false,
-     "direction": "above",
-     "surrogate_median": 0.09942124752698471,
-     "surrogate_q025": 0.09656585941133754,
-     "surrogate_q975": 0.10189058579172183
+     "direction": "below",
+     "surrogate_median": 0.09964244731263193,
+     "surrogate_q025": 0.09749830948863959,
+     "surrogate_q975": 0.10263761895011135
     },
     {
      "id": "lyap_resid",
      "name": "Lyapunov, GARCH residuals",
-     "statistic": 0.10027225760583712,
-     "p_value": 0.51,
+     "statistic": 0.10012896016630031,
+     "p_value": 0.645,
      "p_holm": 1.0,
      "reject": false,
      "direction": "above",
-     "surrogate_median": 0.09938903128110986,
-     "surrogate_q025": 0.09683148351961525,
-     "surrogate_q975": 0.10174943884039846
+     "surrogate_median": 0.09948076693336412,
+     "surrogate_q025": 0.09694950552943579,
+     "surrogate_q975": 0.10191771603997292
     }
    ],
-   "seconds": 38.3
+   "seconds": 71.3
   },
   {
    "asset_class": "Crypto",
    "name": "Bitcoin",
    "ticker": "BTC-USD",
    "note": "trades seven days a week",
-   "start": "2022-09-22",
-   "end": "2026-10-30",
+   "start": "2022-09-29",
+   "end": "2026-11-06",
    "n_obs": 1500,
    "zero_return_share": 0.0,
    "params": {
@@ -620,74 +620,74 @@
     "m": 4
    },
    "garch": {
-    "mu": -0.0005149653407873143,
-    "omega": 5.857419572690908e-05,
-    "alpha": 0.11415371287645149,
-    "beta": 0.8261171100087855,
-    "nu": 3.1556892008533968,
-    "persistence": 0.940270822885237
+    "mu": -0.0004813104869420414,
+    "omega": 6.26578216496906e-05,
+    "alpha": 0.118801599876575,
+    "beta": 0.8214544599248615,
+    "nu": 3.0993040837672554,
+    "persistence": 0.9402560598014366
    },
-   "overall": "Nonlinear dependence is present in the raw series but disappears after GARCH(1,1) filtering: the structure is volatility clustering, not predictable dynamics in the mean.",
+   "overall": "Structure survives GARCH(1,1) filtering. The series contains nonlinear dependence that volatility clustering alone does not explain.",
    "overall_reject": true,
    "tests": [
     {
      "id": "bds_raw",
      "name": "BDS, raw returns",
-     "statistic": 6.294003916981589,
+     "statistic": 6.447368369848851,
      "p_value": 0.005,
      "p_holm": 0.02,
      "reject": true,
      "direction": "above",
-     "surrogate_median": 0.015347098507016536,
-     "surrogate_q025": -1.937225849884197,
-     "surrogate_q975": 1.539268898275228
+     "surrogate_median": -0.08362175332830146,
+     "surrogate_q025": -1.8431161428799667,
+     "surrogate_q975": 1.683397651458868
     },
     {
      "id": "bds_resid",
      "name": "BDS, GARCH residuals",
-     "statistic": 2.0776974299457844,
-     "p_value": 0.035,
-     "p_holm": 0.10500000000000001,
+     "statistic": 2.2365812628450485,
+     "p_value": 0.015,
+     "p_holm": 0.045,
      "reject": true,
      "direction": "above",
-     "surrogate_median": -0.045468310266753686,
-     "surrogate_q025": -1.579309114256543,
-     "surrogate_q975": 1.9300637878752367
+     "surrogate_median": 0.008103347342522924,
+     "surrogate_q025": -1.8160445585944822,
+     "surrogate_q975": 1.8977035551856731
     },
     {
      "id": "lyap_raw",
      "name": "Lyapunov, raw returns",
-     "statistic": 0.10086083593905835,
-     "p_value": 0.685,
-     "p_holm": 1.0,
+     "statistic": 0.10115921402670057,
+     "p_value": 0.525,
+     "p_holm": 0.91,
      "reject": false,
      "direction": "above",
-     "surrogate_median": 0.10030526836770931,
-     "surrogate_q025": 0.09713878660008461,
-     "surrogate_q975": 0.10310056210776465
+     "surrogate_median": 0.10036329793225948,
+     "surrogate_q025": 0.09782898161504149,
+     "surrogate_q975": 0.10305644953308381
     },
     {
      "id": "lyap_resid",
      "name": "Lyapunov, GARCH residuals",
-     "statistic": 0.10057911617760375,
-     "p_value": 0.725,
-     "p_holm": 1.0,
+     "statistic": 0.1009517738126187,
+     "p_value": 0.455,
+     "p_holm": 0.91,
      "reject": false,
      "direction": "above",
-     "surrogate_median": 0.10011004597964857,
-     "surrogate_q025": 0.0974049255609378,
-     "surrogate_q975": 0.10263443214448274
+     "surrogate_median": 0.10008781855788378,
+     "surrogate_q025": 0.097309975788701,
+     "surrogate_q975": 0.10306741454997059
     }
    ],
-   "seconds": 38.4
+   "seconds": 73.2
   },
   {
    "asset_class": "Crypto",
    "name": "Ethereum",
    "ticker": "ETH-USD",
    "note": "trades seven days a week",
-   "start": "2022-09-22",
-   "end": "2026-10-30",
+   "start": "2022-09-29",
+   "end": "2026-11-06",
    "n_obs": 1500,
    "zero_return_share": 0.0,
    "params": {
@@ -695,12 +695,12 @@
     "m": 4
    },
    "garch": {
-    "mu": -1.3396619493179584e-05,
-    "omega": 0.00022759104501838604,
-    "alpha": 0.18417710745995633,
-    "beta": 0.6973328692072795,
-    "nu": 2.9703082745131257,
-    "persistence": 0.8815099766672359
+    "mu": 2.182543064665829e-05,
+    "omega": 0.000250030186755499,
+    "alpha": 0.19715208576155946,
+    "beta": 0.6846981640930226,
+    "nu": 2.9041383042365148,
+    "persistence": 0.8818502498545822
    },
    "overall": "Nonlinear dependence is present in the raw series but disappears after GARCH(1,1) filtering: the structure is volatility clustering, not predictable dynamics in the mean.",
    "overall_reject": true,
@@ -708,61 +708,61 @@
     {
      "id": "bds_raw",
      "name": "BDS, raw returns",
-     "statistic": 5.391818856242955,
+     "statistic": 5.636488978952091,
      "p_value": 0.005,
      "p_holm": 0.02,
      "reject": true,
      "direction": "above",
-     "surrogate_median": -0.07919704715306912,
-     "surrogate_q025": -2.082640193414526,
-     "surrogate_q975": 1.9627010759136039
+     "surrogate_median": -0.006618061105094004,
+     "surrogate_q025": -1.8451180694936746,
+     "surrogate_q975": 1.8071004806281072
     },
     {
      "id": "bds_resid",
      "name": "BDS, GARCH residuals",
-     "statistic": -0.03454436394452837,
-     "p_value": 0.99,
+     "statistic": 0.1463349739095835,
+     "p_value": 0.88,
      "p_holm": 1.0,
      "reject": false,
      "direction": "above",
-     "surrogate_median": -0.0543933968747804,
-     "surrogate_q025": -1.7982695474398953,
-     "surrogate_q975": 1.8059697108018884
+     "surrogate_median": -0.04019337736327564,
+     "surrogate_q025": -1.9230789651651017,
+     "surrogate_q975": 1.7982369042613338
     },
     {
      "id": "lyap_raw",
      "name": "Lyapunov, raw returns",
-     "statistic": 0.08741184130787541,
-     "p_value": 0.76,
+     "statistic": 0.08765198374188529,
+     "p_value": 0.89,
      "p_holm": 1.0,
      "reject": false,
      "direction": "below",
-     "surrogate_median": 0.08781041797517526,
-     "surrogate_q025": 0.08546844884104156,
-     "surrogate_q975": 0.09016795729111887
+     "surrogate_median": 0.08784506141816803,
+     "surrogate_q025": 0.08532021355179148,
+     "surrogate_q975": 0.09020631892021429
     },
     {
      "id": "lyap_resid",
      "name": "Lyapunov, GARCH residuals",
-     "statistic": 0.08661506524241673,
-     "p_value": 0.39,
+     "statistic": 0.08665858794714824,
+     "p_value": 0.37,
      "p_holm": 1.0,
      "reject": false,
      "direction": "below",
-     "surrogate_median": 0.08758947108536999,
-     "surrogate_q025": 0.08562175197285386,
-     "surrogate_q975": 0.09022254632032058
+     "surrogate_median": 0.08780910048724348,
+     "surrogate_q025": 0.08566431852562893,
+     "surrogate_q975": 0.0902514039508419
     }
    ],
-   "seconds": 38.4
+   "seconds": 73.7
   },
   {
    "asset_class": "Commodities and rates",
    "name": "Gold",
    "ticker": "GC=F",
    "note": "front-month future",
-   "start": "2020-11-13",
-   "end": "2026-10-30",
+   "start": "2020-11-20",
+   "end": "2026-11-06",
    "n_obs": 1500,
    "zero_return_share": 0.004,
    "params": {
@@ -770,12 +770,12 @@
     "m": 4
    },
    "garch": {
-    "mu": 0.0002595904926974528,
-    "omega": 1.715747219774314e-06,
-    "alpha": 0.03896741754773147,
-    "beta": 0.9500179211892098,
-    "nu": 4.543299070016527,
-    "persistence": 0.9889853387369413
+    "mu": 0.00024189854730995237,
+    "omega": 1.725388586184904e-06,
+    "alpha": 0.04000915881363517,
+    "beta": 0.9488940325042196,
+    "nu": 4.607276522264407,
+    "persistence": 0.9889031913178548
    },
    "overall": "Nonlinear dependence is present in the raw series but disappears after GARCH(1,1) filtering: the structure is volatility clustering, not predictable dynamics in the mean.",
    "overall_reject": true,
@@ -783,61 +783,61 @@
     {
      "id": "bds_raw",
      "name": "BDS, raw returns",
-     "statistic": 5.614609998251561,
+     "statistic": 5.282558779666725,
      "p_value": 0.005,
      "p_holm": 0.02,
      "reject": true,
      "direction": "above",
-     "surrogate_median": -0.047049258944532366,
-     "surrogate_q025": -1.5663741579870938,
-     "surrogate_q975": 2.1481059054887375
+     "surrogate_median": 0.03915715616462703,
+     "surrogate_q025": -1.8965092790997147,
+     "surrogate_q975": 2.3417958660206333
     },
     {
      "id": "bds_resid",
      "name": "BDS, GARCH residuals",
-     "statistic": 0.2928149845978593,
-     "p_value": 0.755,
-     "p_holm": 1.0,
+     "statistic": -0.1733219830261609,
+     "p_value": 0.885,
+     "p_holm": 0.885,
      "reject": false,
-     "direction": "above",
-     "surrogate_median": -0.022388651098595017,
-     "surrogate_q025": -1.6238016548712164,
-     "surrogate_q975": 1.5562615128910693
+     "direction": "below",
+     "surrogate_median": -0.030354154651755585,
+     "surrogate_q025": -1.6826857226819176,
+     "surrogate_q975": 1.8916845377709133
     },
     {
      "id": "lyap_raw",
      "name": "Lyapunov, raw returns",
-     "statistic": 0.10114731176437664,
-     "p_value": 0.18,
-     "p_holm": 0.54,
+     "statistic": 0.10128835715222177,
+     "p_value": 0.165,
+     "p_holm": 0.495,
      "reject": false,
      "direction": "above",
-     "surrogate_median": 0.09938750641034108,
-     "surrogate_q025": 0.09664670941506483,
-     "surrogate_q975": 0.10166662045770664
+     "surrogate_median": 0.09938846817614942,
+     "surrogate_q025": 0.09717883417523396,
+     "surrogate_q975": 0.1021462166042865
     },
     {
      "id": "lyap_resid",
      "name": "Lyapunov, GARCH residuals",
-     "statistic": 0.09967544727174363,
-     "p_value": 0.855,
-     "p_holm": 1.0,
+     "statistic": 0.10033135376662856,
+     "p_value": 0.405,
+     "p_holm": 0.81,
      "reject": false,
      "direction": "above",
-     "surrogate_median": 0.09947957899820514,
-     "surrogate_q025": 0.09665131338488388,
-     "surrogate_q975": 0.10241381296255145
+     "surrogate_median": 0.09917940323940758,
+     "surrogate_q025": 0.09693346081332932,
+     "surrogate_q975": 0.10190519485526692
     }
    ],
-   "seconds": 38.2
+   "seconds": 72.1
   },
   {
    "asset_class": "Commodities and rates",
    "name": "Brent crude",
    "ticker": "BZ=F",
    "note": "front-month future; WTI excluded (negative price in April 2020)",
-   "start": "2020-11-13",
-   "end": "2026-10-30",
+   "start": "2020-11-20",
+   "end": "2026-11-06",
    "n_obs": 1500,
    "zero_return_share": 0.0033333333333333335,
    "params": {
@@ -845,12 +845,12 @@
     "m": 4
    },
    "garch": {
-    "mu": 0.0007185043474688105,
-    "omega": 1.2935683088770932e-05,
-    "alpha": 0.09448781786922707,
-    "beta": 0.8849027209080118,
-    "nu": 6.246684166043115,
-    "persistence": 0.9793905387772389
+    "mu": 0.0008267935552626032,
+    "omega": 1.3200005579744712e-05,
+    "alpha": 0.09756057441193369,
+    "beta": 0.8839962937327439,
+    "nu": 5.869108505662108,
+    "persistence": 0.9815568681446776
    },
    "overall": "Nonlinear dependence is present in the raw series but disappears after GARCH(1,1) filtering: the structure is volatility clustering, not predictable dynamics in the mean.",
    "overall_reject": true,
@@ -858,61 +858,61 @@
     {
      "id": "bds_raw",
      "name": "BDS, raw returns",
-     "statistic": 10.863379519537649,
+     "statistic": 10.890541355249374,
      "p_value": 0.005,
      "p_holm": 0.02,
      "reject": true,
      "direction": "above",
-     "surrogate_median": 0.0015188982126294274,
-     "surrogate_q025": -1.776848525815574,
-     "surrogate_q975": 2.2031989907810767
+     "surrogate_median": -0.08029400082202653,
+     "surrogate_q025": -1.7025717531086697,
+     "surrogate_q975": 1.83044226545102
     },
     {
      "id": "bds_resid",
      "name": "BDS, GARCH residuals",
-     "statistic": -0.17049377346728167,
-     "p_value": 0.985,
-     "p_holm": 1.0,
+     "statistic": -0.2982177965345278,
+     "p_value": 0.72,
+     "p_holm": 0.93,
      "reject": false,
      "direction": "below",
-     "surrogate_median": -0.1604240995961912,
-     "surrogate_q025": -1.6849851213463343,
-     "surrogate_q975": 1.8592936101678466
+     "surrogate_median": 0.07180664719641013,
+     "surrogate_q025": -2.0237138899064875,
+     "surrogate_q975": 1.8392574418029586
     },
     {
      "id": "lyap_raw",
      "name": "Lyapunov, raw returns",
-     "statistic": 0.12614933305600595,
-     "p_value": 0.13,
-     "p_holm": 0.39,
+     "statistic": 0.12676502637956255,
+     "p_value": 0.165,
+     "p_holm": 0.495,
      "reject": false,
      "direction": "below",
-     "surrogate_median": 0.128582272911229,
-     "surrogate_q025": 0.12532835349321683,
-     "surrogate_q975": 0.13211300206557974
+     "surrogate_median": 0.12902252831814098,
+     "surrogate_q025": 0.12635356230002312,
+     "surrogate_q975": 0.1325144651295618
     },
     {
      "id": "lyap_resid",
      "name": "Lyapunov, GARCH residuals",
-     "statistic": 0.12908589070583115,
-     "p_value": 0.65,
-     "p_holm": 1.0,
+     "statistic": 0.12935784543688947,
+     "p_value": 0.465,
+     "p_holm": 0.93,
      "reject": false,
      "direction": "above",
-     "surrogate_median": 0.1284557527113281,
-     "surrogate_q025": 0.12509674264678794,
-     "surrogate_q975": 0.13105463556826918
+     "surrogate_median": 0.1282833973313386,
+     "surrogate_q025": 0.125793051859697,
+     "surrogate_q975": 0.13087782949144627
     }
    ],
-   "seconds": 38.0
+   "seconds": 71.4
   },
   {
    "asset_class": "Commodities and rates",
    "name": "US 10-year Treasury",
    "ticker": "ZN=F",
    "note": "front-month T-note future",
-   "start": "2020-11-13",
-   "end": "2026-10-30",
+   "start": "2020-11-20",
+   "end": "2026-11-06",
    "n_obs": 1500,
    "zero_return_share": 0.014666666666666666,
    "params": {
@@ -920,12 +920,12 @@
     "m": 4
    },
    "garch": {
-    "mu": 5.833562352493932e-06,
-    "omega": 6.926515473641904e-08,
-    "alpha": 0.043673136061877775,
-    "beta": 0.953328421874565,
-    "nu": 9.459648878167808,
-    "persistence": 0.9970015579364427
+    "mu": 4.86195160050846e-06,
+    "omega": 6.997239779898467e-08,
+    "alpha": 0.04258409019758937,
+    "beta": 0.9541915608884826,
+    "nu": 9.649325137588779,
+    "persistence": 0.9967756510860719
    },
    "overall": "Nonlinear dependence is present in the raw series but disappears after GARCH(1,1) filtering: the structure is volatility clustering, not predictable dynamics in the mean.",
    "overall_reject": true,
@@ -933,74 +933,74 @@
     {
      "id": "bds_raw",
      "name": "BDS, raw returns",
-     "statistic": 7.184970148048869,
+     "statistic": 7.017525495252249,
      "p_value": 0.005,
      "p_holm": 0.02,
      "reject": true,
      "direction": "above",
-     "surrogate_median": 0.019676341933332217,
-     "surrogate_q025": -1.6927635288775424,
-     "surrogate_q975": 2.0967145165401937
+     "surrogate_median": 0.0642407959290173,
+     "surrogate_q025": -1.6788416844423653,
+     "surrogate_q975": 1.7444675984109195
     },
     {
      "id": "bds_resid",
      "name": "BDS, GARCH residuals",
-     "statistic": -0.37606473393475165,
-     "p_value": 0.77,
+     "statistic": -0.43620788548575523,
+     "p_value": 0.62,
      "p_holm": 1.0,
      "reject": false,
      "direction": "below",
-     "surrogate_median": -0.09760716097326749,
-     "surrogate_q025": -1.7646544762814538,
-     "surrogate_q975": 2.1108979010286486
+     "surrogate_median": 0.044406301928698946,
+     "surrogate_q025": -1.9082603542504875,
+     "surrogate_q975": 1.9422090981479248
     },
     {
      "id": "lyap_raw",
      "name": "Lyapunov, raw returns",
-     "statistic": 0.09885541687169928,
-     "p_value": 0.74,
+     "statistic": 0.09899678795947153,
+     "p_value": 0.855,
      "p_holm": 1.0,
      "reject": false,
      "direction": "below",
-     "surrogate_median": 0.09923609590384647,
-     "surrogate_q025": 0.09678976425987287,
-     "surrogate_q975": 0.10145872865675598
+     "surrogate_median": 0.09937728254068098,
+     "surrogate_q025": 0.09595684139528911,
+     "surrogate_q975": 0.10175572906144098
     },
     {
      "id": "lyap_resid",
      "name": "Lyapunov, GARCH residuals",
-     "statistic": 0.10091955230465696,
+     "statistic": 0.10115412501189025,
      "p_value": 0.17,
      "p_holm": 0.51,
      "reject": false,
      "direction": "above",
-     "surrogate_median": 0.09920397908452235,
-     "surrogate_q025": 0.09686330437659028,
-     "surrogate_q975": 0.10153275353494359
+     "surrogate_median": 0.09925043943074179,
+     "surrogate_q025": 0.09673317458747524,
+     "surrogate_q975": 0.10165601584831806
     }
    ],
-   "seconds": 28.1
+   "seconds": 48.8
   },
   {
    "asset_class": "Private markets",
    "name": "Listed private equity",
    "ticker": "PSP",
    "note": "Invesco Global Listed Private Equity ETF; a daily proxy, since private fund returns are quarterly and appraisal-smoothed",
-   "start": "2020-11-10",
-   "end": "2026-10-30",
+   "start": "2020-11-17",
+   "end": "2026-11-06",
    "n_obs": 1500,
-   "zero_return_share": 0.014,
+   "zero_return_share": 0.013333333333333334,
    "params": {
     "tau": 3,
     "m": 4
    },
    "garch": {
-    "mu": 0.000539832636508245,
-    "omega": 5.229980614638103e-06,
-    "alpha": 0.06948464968501059,
-    "beta": 0.9050442650056099,
-    "nu": 7.5487321074438185,
-    "persistence": 0.9745289146906204
+    "mu": 0.0005309675253332334,
+    "omega": 6.320429003307883e-06,
+    "alpha": 0.07953355416594945,
+    "beta": 0.8915507437654258,
+    "nu": 7.389621962566838,
+    "persistence": 0.9710842979313752
    },
    "overall": "Nonlinear dependence is present in the raw series but disappears after GARCH(1,1) filtering: the structure is volatility clustering, not predictable dynamics in the mean.",
    "overall_reject": true,
@@ -1008,53 +1008,53 @@
     {
      "id": "bds_raw",
      "name": "BDS, raw returns",
-     "statistic": 7.660033289061759,
+     "statistic": 8.18626625477468,
      "p_value": 0.005,
      "p_holm": 0.02,
      "reject": true,
      "direction": "above",
-     "surrogate_median": -0.26427063931405215,
-     "surrogate_q025": -1.697159604832557,
-     "surrogate_q975": 1.78136968981339
+     "surrogate_median": -0.08532968586343367,
+     "surrogate_q025": -1.9562421539317902,
+     "surrogate_q975": 1.772940584003377
     },
     {
      "id": "bds_resid",
      "name": "BDS, GARCH residuals",
-     "statistic": 0.04808371798173386,
-     "p_value": 0.805,
+     "statistic": 0.2761754202378402,
+     "p_value": 0.705,
      "p_holm": 1.0,
      "reject": false,
      "direction": "above",
-     "surrogate_median": -0.12881242444729124,
-     "surrogate_q025": -1.89051744451816,
-     "surrogate_q975": 1.5360896974875557
+     "surrogate_median": -0.14237058684264686,
+     "surrogate_q025": -1.809137634236464,
+     "surrogate_q975": 2.000799638065766
     },
     {
      "id": "lyap_raw",
      "name": "Lyapunov, raw returns",
-     "statistic": 0.09901744830928641,
-     "p_value": 0.95,
+     "statistic": 0.09919412848165766,
+     "p_value": 1.0,
      "p_holm": 1.0,
      "reject": false,
      "direction": "below",
-     "surrogate_median": 0.09905733460976197,
-     "surrogate_q025": 0.09620088413521177,
-     "surrogate_q975": 0.10184767573653804
+     "surrogate_median": 0.09920061869170428,
+     "surrogate_q025": 0.09660119209307692,
+     "surrogate_q975": 0.10203622324219416
     },
     {
      "id": "lyap_resid",
      "name": "Lyapunov, GARCH residuals",
-     "statistic": 0.10008855137678362,
-     "p_value": 0.515,
+     "statistic": 0.09986448217699574,
+     "p_value": 0.61,
      "p_holm": 1.0,
      "reject": false,
      "direction": "above",
-     "surrogate_median": 0.09922006568438116,
-     "surrogate_q025": 0.09681800654688717,
-     "surrogate_q975": 0.10195681613702964
+     "surrogate_median": 0.09916437585305941,
+     "surrogate_q025": 0.09680843885479082,
+     "surrogate_q975": 0.10216050714505734
     }
    ],
-   "seconds": 28.1
+   "seconds": 48.8
   }
  ]
 }
